@@ -1,10 +1,11 @@
 # PRIMA: Boosting Animal Mesh Recovery with Taxonomic Priors and Adaptation-Driven Data Bootstrapping
 
 
-This is the official implementation of the approach described in the preprint:
+This is the official implementation of the approach described in our WACV 2027 paper:
 
 PRIMA: Boosting Animal Mesh Recovery with Taxonomic Priors and Adaptation-Driven Data Bootstrapping \
-Xiaohang Yu, Ti Wang, Mackenzie Weygandt Mathis
+Xiaohang Yu, Ti Wang, Mackenzie Weygandt Mathis \
+WACV 2027
 
 ![PRIMA teaser](images/teaser.png)
 
@@ -243,9 +244,11 @@ This release builds on several open-source projects, including:
 If you use this code in your research, please cite our PRIMA paper.
 
 ```bibtex
-@misc{yu_prima,
+@inproceedings{yu2027prima,
   title={PRIMA: Boosting Animal Mesh Recovery with Taxonomic Priors and Adaptation-Driven Data Bootstrapping},
-  author={Xiaohang Yu and Ti Wang and Mackenzie Weygandt Mathis},
+  author={Yu, Xiaohang and Wang, Ti and Mathis, Mackenzie Weygandt},
+  booktitle={Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year={2027}
 }
 ```
 
